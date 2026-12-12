@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", ui-monospace, monospace;
+  --font-sans: "Pixelify Sans", ui-monospace, monospace;
+  --color-wood: #8b5a2b;
+  --color-wood-dark: #5c3a1a;
+  --color-paper: #f6e3b4;
+  --color-ink: #4a2f14;
+}
+
+/* The pixel landscape is drawn by the Landscape component */
+body {
+  color: #4a2f14;
+  background-color: #6ec6f0;
+}
+
+@layer components {
+  .panel {
+    background: #f6e3b4;
+    color: #4a2f14;
+    border: 4px solid #5c3a1a;
+    border-radius: 6px;
+    box-shadow: inset 0 0 0 3px #d9b77a, 0 5px 0 #3b2410;
+  }
+  .panel-wood {
+    background: #8b5a2b;
+    color: #fdf0cf;
+    border: 4px solid #3b2410;
+    border-radius: 6px;
+    box-shadow: inset 0 0 0 3px #b07a40, 0 5px 0 #2a1808;
+  }
+  .btn {
+    background: #e8cf93;
+    color: #4a2f14;
+    border: 3px solid #5c3a1a;
+    border-radius: 4px;
+    padding: 0.2rem 0.7rem;
+    font-weight: 600;
+    box-shadow: 0 3px 0 #3b2410;
+    cursor: pointer;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  .btn:active { transform: translateY(3px); box-shadow: none; }
+  .btn-green { background: #7cc24f; }
+  .btn-red { background: #e0674f; color: #fff; }
+  .field {
+    width: 100%;
+    background: #fff6dc;
+    color: #4a2f14;
+    border: 3px solid #8b5a2b;
+    border-radius: 4px;
+    padding: 0.4rem 0.6rem;
+    outline: none;
+  }
+  .field:focus { border-color: #3f8f2f; }
+  .field::placeholder { color: #a98a5a; }
+  .badge {
+    display: inline-block;
+    border: 2px solid #5c3a1a;
+    border-radius: 4px;
+    padding: 0 0.4rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+}
