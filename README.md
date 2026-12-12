@@ -59,6 +59,3 @@ The board when it is empty, after adding quests, and after completing one:
 ![Quests added](screenshots/02-quests-added.png)
 ![Quest completed](screenshots/03-quest-completed.png)
 
-Running the project locally with `npm run dev`:
-
-![npm run dev](screenshots/04-npm-run-dev.png)
