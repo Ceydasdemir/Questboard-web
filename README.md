@@ -19,8 +19,8 @@ This is the front end for the [Quest Board API](https://github.com/Ceydasdemir/Q
 You need Node.js 18 or newer.
 
 ```bash
-git clone https://github.com/Ceydasdemir/questboard-web.git
-cd questboard-web
+git clone https://github.com/Ceydasdemir/Questboard-web.git
+cd Questboard-web
 npm install
 npm run dev
 ```
@@ -49,7 +49,7 @@ netlify.toml    Netlify build settings
 2. On netlify.com choose **Add new site > Import an existing project** and pick the repo.
 3. Netlify reads `netlify.toml` (build command `npm run build`, publish folder `dist`), so just press **Deploy**.
 
-Live site: _add your Netlify link here_
+Live site: https://questboard-web.netlify.app
 
 ## Screenshots
 
@@ -58,4 +58,3 @@ The board when it is empty, after adding quests, and after completing one:
 ![Empty board](screenshots/01-empty-board.png)
 ![Quests added](screenshots/02-quests-added.png)
 ![Quest completed](screenshots/03-quest-completed.png)
-
